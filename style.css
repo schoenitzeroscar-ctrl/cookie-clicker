@@ -1,0 +1,52 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff8ed;
+}
+
+h1 {
+    font-size: 50px;
+}
+
+p {
+    font-size: 30px;
+}
+
+#cookieButton {
+    width: 400px;
+    height: 400px;
+
+    background-image: url("Bilder/cookie.png");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+
+    transition: transform 0.15s ease;
+}
+
+#cookieButton:active {
+    transform: scale(0.85);
+}
+
+#upgradeButton {
+    padding: 15px 25px;
+    font-size: 18px;
+    background-color: #b87942;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#upgradeButton:hover {
+    background-color: #8f552b;
+}
