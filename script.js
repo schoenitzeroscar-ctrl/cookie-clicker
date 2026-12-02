@@ -25,7 +25,7 @@ upgradeButton.addEventListener("click", function() {
 
     let upgradeCost = upgradePrices[upgradeLevel];
 
-    if (cookies >= upgradeCost) {
+    if 
         cookies -= upgradeCost;
         clickPower += 1;
         upgradeLevel++;
